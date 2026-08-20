@@ -1,0 +1,11 @@
+# 本地决策记录不入库（各项目写在自己的 .cursor/product-dev-log/）
+product-dev-log/
+.cursor/product-dev-log/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+.idea/
+.vscode/
